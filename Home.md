@@ -1,0 +1,38 @@
+# Final Project Online Design File
+
+Group members:
+* Anastasia Myers
+* Lauren Shackleford
+* Rebecca Stacy
+
+Date: 4/16/2024
+
+## Summary
+
+The purpose of this project was to create a functional claw machine. As a group, we worked to decide what functions to include in our project. We concluded that our claw machine should have the following functions: A functional claw, user control over the claw, a mechanism to sense "coin" placement to play the game, and a structure to house the game. The result of this project was a small functional claw machine. This project was completed over several steps, the first step was to create the box that was housing the game. The next step was to create the gantry system as well as the claw, this led to coding each aspect in Arduino IDE (claw movement, drop, and closing). Followed by the integration of our code into an app and the addition of the "coin" sensor to signal the game to start.
+
+During this project, we were also introduced to "scrum". Scrum is commonly used in settings where groups are working on a large project together. Scrum encourages communication and frequent project updates between team members which in turn can increase the efficiency of teamwork. As a result, we were able to practice efficient communication as a team. Being able to communicate interpersonally is an important skill for many jobs, so practicing it now was a valuable experience.
+
+## Design Description
+
+### Box
+
+#### Equipment
+- 6 x 1/8" 11.5 x 23.5" Plywood
+- 3 X 1/8" 12 x 12" Clear acrylic sheets
+
+### Claw
+
+### Gantry
+
+### Wiring
+
+### Code & App
+
+## Testing Description
+
+## Design Decision Discussion
+
+## Test Results Discussion
+
+## Testing Results
