@@ -27,9 +27,9 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 #### Procedure
 
 1. The files to laser-cut the required pieces for this build have been included in this repository. We created the files for this part of the project using Adobe Illustrator. There are a few small pieces included in this build so be mindful.
-2. After cutting all the pieces, begin assembling by gluing supports to each wall of the box, followed by carefully gluing the walls of the machine to the base of the machine. 
-
-3.
+2. After cutting all the pieces, begin assembling by gluing supports to each wall of the box, followed by carefully gluing the walls of the machine to the base of the machine. The support pieces will aid in keeping the walls upright as the glue dries and will also serve as a resting point for the floor of the game.
+![IMAGE](https://github.com/Perc312/BAE305-SP24-Project/blob/main/Gluing2.jpg)
+3. Glue the floor of the game together this involves creating small walls around the toy drop area and the hole where the wires are strung from the base to the gantry system. You can also glue the chute for the toy drop together.
 
 ### Claw
 
