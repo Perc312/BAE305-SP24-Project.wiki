@@ -61,10 +61,39 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 - Rubber bands
 - Glue
 - String
+- Cardboard
+- 1/8" plywood
+- scotch tape
 
 #### Procedure
 
-1. 
+1. Cut one 3in by 10in strip of cardboard, four 3in by 1in strips of cardboard, and one 3in by 3in square of cardboard. 
+2. Cut notches 2 inches apart into two of the 3x1in strips (shown below) 
+
+![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/d1379599-dae8-4c38-bb2e-3324241431d5)
+
+
+3. Glue two sliders onto the 3x10in strip of cardboard 2 inches apart such that the aluminum tubes can be slid through perpendicular to the cardboard's long edge. 
+4. Flip the strip over so the sliders are on the bottom. Glue the two notched 3x1in strips upright on either side of the 10in edge of the 3x10in strip (shown below). 
+
+![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/2fa5d70e-4c92-4aaf-a994-7d1ee640d097)
+
+
+5. Glue two sliders onto the 3x3in cardboard square 2 inches apart. Slide two more aluminum rods through the sliders. 
+6. Make sure the cardboard square can slide freely along the aluminum tubes. Glue each tube into the notches cut into the 3x1in strips so the sliders are facing down towards the long strip, and the tubes are parallel to each other and to the long side of the 3x10 in strip.
+7. Once dry, flip the strip over and attach one motor in between the first set of sliders glued to the bottom of the long strip so the motor is parallel with the first set of rods and sliders. 
+8. Once dry, flip the strip back over and attach a second motor onto the 3x3in square so it is parallel with the second set of rods and sliders. 
+9. Glue the remaining two 3x1in cardboard strips vertically between the second set of rods so they stick up above them.
+10. Poke a hole in each of these strips directly across from each other. Feed one rubber band through each hole and tie on each end so the rubber band is taught. The rubber band should go directly across one spoke of the second motor without touching the body of the motor. 
+11. Wrap the rubber band around the spoke of the motor one time
+12. Make a small disc out of scotch tape or any lightweight material to glue to the end of the spoke of the motor so the rubber band does not fall off. 
+13. Cut two 3in by 4in rectangles of plywood with two 0.3in diameter holes drilled in the top 2 inches apart, and one 0.15in diameter hole drilled in between them (shown below).
+ 
+![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/67c97481-730e-4d5c-94cf-3d4ab6c4cebe)
+
+14. Glue these rectangles onto the top of the box across from each other so the holes align such that the first set of rods can be inserted into them. The apparatus should be inserted so that the long cardboard strip is on top and the cardboard square hangs below.  
+15. Repeat steps 10, 11, and 12 using the motor glued to the long strip and the smaller hole in each wood rectangle to thread the rubber band through. 
+
 
 ### Wiring
 
