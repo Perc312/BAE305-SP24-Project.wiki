@@ -46,6 +46,8 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 
 #### Procedure
 
+
+
 ### Gantry
 
 #### Equipment
@@ -59,7 +61,7 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 
 #### Procedure
 
-
+1. 
 
 ### Wiring
 
