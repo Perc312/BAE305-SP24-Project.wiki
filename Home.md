@@ -46,7 +46,22 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 
 ### Gantry
 
+#### Equipment
+- 4 x 12" long, .25" diameter aluminum rods
+- Sliders
+- 3 x Motors 
+- Cardboard
+- Rubber bands
+- Glue
+- String
+
 ### Wiring
+
+#### Equipment
+- 2 x Arduino red boards
+- Line sensor
+- H-bridge
+- Various wires (boy, and girl)
 
 ### Code & App
 
