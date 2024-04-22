@@ -44,6 +44,8 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 - Epilog laser cutter
 - Adobe Illustrator
 
+#### Procedure
+
 ### Gantry
 
 #### Equipment
@@ -55,15 +57,26 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 - Glue
 - String
 
+#### Procedure
+
+
+
 ### Wiring
 
 #### Equipment
 - 2 x Arduino red boards
+- 2 X Dual TB6612FNG, H-bridge motor driver
 - Line sensor
-- H-bridge
 - Various wires (boy, and girl)
 
+#### Procedure
+
 ### Code & App
+
+#### Equipment
+- Arduino IDE
+- MIT App inventor
+- LG G7 Phone
 
 ## Testing Description
 
