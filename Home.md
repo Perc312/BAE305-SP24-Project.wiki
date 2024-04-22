@@ -46,7 +46,10 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 
 #### Procedure
 
-
+1. The files to laser-cut the required pieces for this build have been included in this repository as well. We created the files for this part of the project using Adobe Illustrator. The files used to create the claw were inspired by designs found online. 
+2. After cutting all the pieces, the servo motor should snap into the wood pieces, there are holes included to secure the two pieces to each other. Secure the two pieces together using a bolt and two nuts
+3. Glue the end pieces of the claw onto the claw pieces, this increases the thickness of where the claw grips making it easier to grab things.
+4. Finally, add the gear pieces to the servo motor, they should be interlocking. This is done by first gluing a servo piece to the gear with the larger hole, followed by securing this gear to the servo motor. Afterward, use hardware to gently secure the other gear to the first gear. The two gears should be interlocked so when one moves the other moves as well. Ensure that the gears are in the closed position when doing this to make the process easier. 
 
 ### Gantry
 
