@@ -43,6 +43,7 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 - Wood glue
 - Epilog laser cutter
 - Adobe Illustrator
+- String
 
 #### Procedure
 
@@ -54,13 +55,12 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 ### Gantry
 
 #### Equipment
-- 4 x 12" long, .25" diameter aluminum rods
+- 4 x 12" long, 0.25" diameter aluminum rods
 - Sliders
 - 3 x Motors 
 - Cardboard
 - Rubber bands
 - Glue
-- String
 - Cardboard
 - 1/8" plywood
 - scotch tape
