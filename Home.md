@@ -152,11 +152,17 @@ Apart from the fact that the servo motor was available to us, servo motors are a
 
 ### Wiring 
 
+ 
+
 Before creating our wiring system, we decided on what was necessary to include to create a functioning system. We concluded that we needed to use three brush motors. Two motors were used to create movement along the gantry system, one motor was used to control the claw drop. We also needed to wire the servo motor which was used to open and close the claw. Finally, we added a line sensor to help trigger the beginning of the game.  
 
-Because of these requirements, we needed to use two breadboards for this project. This was because one breadboard did not have enough pins to run more than two motors.  
+Because of these requirements, we needed to use two breadboards for this project. This was because one breadboard did not have enough pins to run more than two motors. Because we used two Arduinos, we had to work to connect them so they could communicate. 
+
+Physically we hid the Arduinos underneath the game's flooring to give the project a cleaner look. We wired the gantry through a small hole in the floor of the game.  
 
 ### Code and app 
+
+We decided to use an app for this project to avoid creating a physical control system. A physical control system would have involved creating a controller for claw movement, and
 
 ## Test Results Discussion
 
