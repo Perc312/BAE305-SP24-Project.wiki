@@ -121,6 +121,37 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 
 ## Design Decision Discussion
 
+### Box 
+
+When making the box we decided to use a laser cutter to cut the pieces out, this meant we also had to use adobe illustrator to create the design files for the box. Laser cutting was chosen because it provides precise and accurate cuts at a high speed.  
+
+Before creating the boxes design, we decided on a few key components. The box had to have area for a gantry, and we also wanted it to be easy to take apart and reassemble so it would be easy to work on the wiring for the project. To begin, we decided on the size of the box. We wanted the product to be medium so there was enough space inside the box to wire the mechanism. Afterward we decided on window size, and placement. When choosing the placement of the windows we chose to have a 2-inch cover on the top of the box to help hide electronics from the users. 
+
+One of the most important design components was the supports on the inside of the box. These supports are used to hold up the game floor without gluing it to the box. It was also necessary to include any holes in the design when laser cutting. The holes included in the design are for the toy drop, the line sensor, and a hole in the back for the wiring of the Arduinos. This design also hides most of the circuitry, helping it look cleaner than if the circuits were visible in the final design. We also cut a hole in the floor to string the wiring through, this was so we could wire it from the base to the top of the box where the gantry is located.  
+
+To secure the pieces of the box together, we chose to use glue instead of hardware because wood glue provides a strong bond. This decision caused the box's construction to take longer because it was necessary to hold the pieces in place while the box dried. 
+ 
+### Claw 
+
+To design the claw, we wanted to use what we already had to reduce costs. What we had on hand was a mini servo which was included in our spark fun kits, we also had access to various hardware pieces, and scrap wood. The necessary function for a claw is to open and close on command so this worked with the servo motor.  
+
+We chose to use a gear system for the claws opening and closing mechanism. This is because with gears if we move one gear then the other gear will move as well, allowing the claw to open and close with one gear.  
+
+Apart from the fact that the servo motor was available to us, servo motors are also efficient and are capable of operating with high efficiency. This was attractive to use with a claw where we wanted to design how far to open and close it. Servo motors are also relatively easy to code in comparison to some other motors. 
+
+
+### Gantry 
+
+
+
+### Wiring 
+
+Before creating our wiring system, we decided on what was necessary to include to create a functioning system. We concluded that we needed to use three brush motors. Two motors were used to create movement along the gantry system, one motor was used to control the claw drop. We also needed to wire the servo motor which was used to open and close the claw. Finally, we added a line sensor to help trigger the beginning of the game.  
+
+Because of these requirements, we needed to use two breadboards for this project. This was because one breadboard did not have enough pins to run more than two motors.  
+
+### Code and app 
+
 ## Test Results Discussion
 
 ## Testing Results
