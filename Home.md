@@ -93,6 +93,11 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 
 14. Glue these rectangles onto the top of the box across from each other so the holes align such that the first set of rods can be inserted into them. The apparatus should be inserted so that the long cardboard strip is on top and the cardboard square hangs below.  
 15. Repeat steps 10, 11, and 12 using the motor glued to the long strip and the smaller hole in each wood rectangle to thread the rubber band through. 
+16. stabilize as needed, final design shown below:
+
+![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/9f1d7088-e3f0-487f-accd-e3c19898f681)
+![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/b1388da8-1f9e-48a5-ab85-33a0d50a399d)
+
 
 
 ### Wiring
