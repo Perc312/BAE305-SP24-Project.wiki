@@ -31,7 +31,7 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 ![IMAGE](https://github.com/Perc312/BAE305-SP24-Project/blob/main/Gluing2.jpg)
 3. Glue the floor of the game together this involves creating small walls around the toy drop area and the hole where the wires are strung from the base to the gantry system. You can also glue the chute for the toy drop together and then glue it within the box. Do not glue the floor of the game down because you will need to remove it to work on circuitry that is stored below the floor.
 
-4. Glue the supports for the acrylic sheet into the corners of the box. After these finish drying, slide the acrylic sheets into the supports, the bottom of the sheet will rest on the floor of the game as well. The sheets and floor of the game will remain unfixed so it is easy to open the mechanism up.
+4. Glue the supports for the acrylic sheet into the corners of the box. After these finish drying, slide the acrylic sheets into the supports, the bottom of the sheet will rest on the floor of the game as well. The sheets of acrylic and the floor of the game will remain unfixed so it is easy to open the mechanism up.
 
 ### Claw
 
