@@ -229,19 +229,35 @@ For our app we included five buttons, they included forward, backward, right, le
 
 #### Gantry
 
+- The gantry can move the claw to any coordinate inside the box.
+- The gantry supports the claw.
+
 #### Wiring
 
 - The system can operate with two Arduinos
 
 #### Code & App
 
+- The user is able to move the claw back and forth, left and right
+
+
 ### System limitations 
 
 #### Box
 
+- The dimensions are not quite exact, some of the corners look uneven, this is only an aesthetic problem.
+- The box is quite small, so the user does not have much space to move the claw around. 
+
 #### Claw
 
+- The claw is limited in how wide the mouth can open, limiting the size of objects it can grab.
+- The string supporting the claw is not directly centered, so the claw is slightly lopsided. 
+
 #### Gantry
+
+- The movement of the motors in the gantry is jerky.
+- The gantry can only move the claw either left or right or back and forth; it can not go diagonally.
+- This design is not very durable. 
 
 #### Wiring
 
@@ -249,6 +265,8 @@ For our app we included five buttons, they included forward, backward, right, le
 - It was necessary to use two Arduinos instead of conforming to one Arduino
 
 #### Code & App
+
+- The user can only move the claw around at certain increments each time they press the button, making dexterity difficult.
 
 ## Testing Results
 
