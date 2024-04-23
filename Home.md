@@ -35,6 +35,32 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 4. Glue the supports for the acrylic sheet into the corners of the box. After these finish drying, slide the acrylic sheets into the supports, the bottom of the sheet will rest on the floor of the game as well. The sheets of acrylic and the floor of the game will remain unfixed so it is easy to open the mechanism up.
 
 
+
+### Claw
+
+#### Equipment
+- 1/8" Plywood
+- Servo motor
+- Bolts and nuts
+- Wood glue
+- Epilog laser cutter
+- Adobe Illustrator
+- Empty bobbin
+- String
+- 1 motor
+
+#### Procedure
+
+1. The files to laser-cut the required pieces for this build have been included in this repository as well. We created the files for this part of the project using Adobe Illustrator. The files used to create the claw were inspired by designs found online. 
+2. After cutting all the pieces, the servo motor should snap into the wood pieces, there are holes included to secure the two pieces to each other. Secure the two pieces together using a bolt and two nuts
+3. Glue the end pieces of the claw onto the claw pieces, this increases the thickness of where the claw grips making it easier to grab things.
+4. Add the gear pieces to the servo motor, they should be interlocking. This is done by first gluing a servo piece to the gear with the larger hole, followed by securing this gear to the servo motor. Afterward, use hardware to gently secure the other gear to the first gear. The two gears should be interlocked so when one moves the other moves as well. Ensure that the gears are in the closed position when doing this to make the process easier. 
+5. Glue the empty bobbin onto one spoke of another motor so it spins like a wheel when the motor is on. Glue one end of a 20in length of string onto the bobbin so the string will wind around it when the motor spins. 
+7. Attach the other end of the string to the claw so that the claw hangs evenly and is not tilted. 
+6. Once the gantry section is complete, attach this motor with the claw attached below the bottom motor of the gantry (shown below).
+
+![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/70e9d909-c3cd-474b-b39b-4113b09d1071)
+
 ### Gantry
 
 #### Equipment
@@ -79,31 +105,6 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 16. Stabilize as needed, final design shown below:
 
 ![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/9f1d7088-e3f0-487f-accd-e3c19898f681)
-![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/70e9d909-c3cd-474b-b39b-4113b09d1071)
-
-### Claw
-
-#### Equipment
-- 1/8" Plywood
-- Servo motor
-- Bolts and nuts
-- Wood glue
-- Epilog laser cutter
-- Adobe Illustrator
-- Empty bobbin
-- String
-- 1 motor
-
-#### Procedure
-
-1. The files to laser-cut the required pieces for this build have been included in this repository as well. We created the files for this part of the project using Adobe Illustrator. The files used to create the claw were inspired by designs found online. 
-2. After cutting all the pieces, the servo motor should snap into the wood pieces, there are holes included to secure the two pieces to each other. Secure the two pieces together using a bolt and two nuts
-3. Glue the end pieces of the claw onto the claw pieces, this increases the thickness of where the claw grips making it easier to grab things.
-4. Add the gear pieces to the servo motor, they should be interlocking. This is done by first gluing a servo piece to the gear with the larger hole, followed by securing this gear to the servo motor. Afterward, use hardware to gently secure the other gear to the first gear. The two gears should be interlocked so when one moves the other moves as well. Ensure that the gears are in the closed position when doing this to make the process easier. 
-5. Glue the empty bobbin onto one spoke of another motor so it spins like a wheel when the motor is on. Glue one end of a 20in length of string onto the bobbin so the string will wind around it when the motor spins. 
-7. Attach the other end of the string to the claw so that the claw hangs evenly and is not tilted. 
-6. Once the gantry section is complete, attach this motor with the claw attached below the bottom motor of the gantry (shown in gantry final design image above).
-
 
 
 ### Wiring
