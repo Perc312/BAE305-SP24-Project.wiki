@@ -131,6 +131,14 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 
 ## Testing Description
 
+### Gantry
+
+To make sure the gantry functioned properly, we had to test that the motor were powerful enough to pull the whole system along the rods, that the bearings could slide easily over the rods, and that the motor could move in a straight line along the rubber band from one end of the box to the other in both the x and y directions. 
+
+To ensure that the system could meet these requirements, we tested these features continuously as we were building it. The most challenging part was keeping both sets of rods and bearings perfectly straight at any points where they were glued down. Otherwise, the motors could not slide on them. Our tests showed that connecting the gantry to the box affected how the rods were positioned, and we therefore settled on a design that allowed us to remove the gantry from the box and adjust it if needed. 
+
+We tested each motor on its own before testing them together by isolating the part of the code that ran each motor.   
+
 ## Design Decision Discussion
 
 ### Box 
