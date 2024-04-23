@@ -144,9 +144,11 @@ The second claw was provided to us by Dr. Jarro. We were unable to use this claw
 
 Finally, we created a third claw. To test its capabilities, we wired it and coded it to open and close. This claw had the ability to fully open which is what we were looking for. This was done using Arduino IDE and a red board. 
 
+When assembling the system, we needed to test how far the claw needed to drop, this was done by adjusting the motor parameters to ensure that when the claw dropped it did not collide with the floor of the game. Another parameter we needed to test with the claw before adding it to the system was how far the claw would open and close, as well as what the servo considered to be "home." Both of these were done using trial and error.
+
 ### Gantry
 
-To make sure the gantry functioned properly, we had to test that the motor were powerful enough to pull the whole system along the rods, that the bearings could slide easily over the rods, and that the motor could move in a straight line along the rubber band from one end of the box to the other in both the x and y directions. 
+To make sure the gantry functioned properly, we had to test that the motor was powerful enough to pull the whole system along the rods, that the bearings could slide easily over the rods, and that the motor could move in a straight line along the rubber band from one end of the box to the other in both the x and y directions. 
 
 To ensure that the system could meet these requirements, we tested these features continuously as we were building it. The most challenging part was keeping both sets of rods and bearings perfectly straight at any points where they were glued down. Otherwise, the motors could not slide on them. Our tests showed that connecting the gantry to the box affected how the rods were positioned, and we therefore settled on a design that allowed us to remove the gantry from the box and adjust it if needed. 
 
@@ -162,16 +164,19 @@ To sum up our testing procedure we worked with each component individually prior
 
 For our coding approach, our testing procedure could be described as trial and error. If we attached a component and it did not work with the code we problem solved until the component properly worked. 
 
-### Entire system**Unfinished**
+### Entire system
 
-To test the entire system we 
+To test the entire system we also used a trial and error approach. To test the functionality of the system we went ahead and attempted to use it and if parts had issues working we worked to find the issue and correct it. 
 
+The functionality that we looked for in the entire system was a working gantry, a working claw drop button, a claw that closed on time, and that the claw would return to the toy drop area before opening.
+
+Most importantly we wanted to make sure it was possible to win the game. 
 
 ## Design Decision Discussion
 
 ### Box 
 
-When making the box we decided to use a laser cutter to cut the pieces out, this meant we also had to use adobe illustrator to create the design files for the box. Laser cutting was chosen because it provides precise and accurate cuts at a high speed.  
+When making the box we decided to use a laser cutter to cut the pieces out, this meant we also had to use Adobe Illustrator to create the design files for the box. Laser cutting was chosen because it provides precise and accurate cuts at a high speed.  
 
 Before creating the boxes design, we decided on a few key components. The box had to have area for a gantry, and we also wanted it to be easy to take apart and reassemble so it would be easy to work on the wiring for the project. To begin, we decided on the size of the box. We wanted the product to be medium so there was enough space inside the box to wire the mechanism. Afterward we decided on window size, and placement. When choosing the placement of the windows we chose to have a 2-inch cover on the top of the box to help hide electronics from the users. 
 
