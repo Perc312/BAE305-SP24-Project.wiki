@@ -216,7 +216,39 @@ For our app we included five buttons, they included forward, backward, right, le
 
 ### System capabilities
 
+### Box
+
+- The box houses both Arduinos.
+- The box can be disassembled to work on internal wiring.
+- The box can withstand minor physical forces.
+
+#### Claw
+
+- The claw is capable of dropping down to the floor and grabbing objects placed on the floor.
+- The claw opens and closes once dropped.
+
+#### Gantry
+
+#### Wiring
+
+- The system can operate with two Arduinos
+
+#### Code & App
+
 ### System limitations 
+
+#### Box
+
+#### Claw
+
+#### Gantry
+
+#### Wiring
+
+- The wiring for the machine must be physically connected to the Arduino
+- It was necessary to use two Arduinos instead of conforming to one Arduino
+
+#### Code & App
 
 ## Testing Results
 
