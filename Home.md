@@ -145,7 +145,6 @@ We chose to use a gear system for the claws opening and closing mechanism. This 
 
 Apart from the fact that the servo motor was available to us, servo motors are also efficient and are capable of operating with high efficiency. This was attractive to use with a claw where we wanted to design how far to open and close it. Servo motors are also relatively easy to code in comparison to some other motors. 
 
-
 ### Gantry 
 
 As the gantry was the most mechanically complicated part of this project, we looked at a lot of different designs from different creators online. Most designs required pretty specialized materials that we did not have the budget for, so we were limited in our design options. For our first attempt, we used the laser cutter to cut out wooden wheels to glue to the motor, and wooden tracks for them to "drive" across. However, this design was unstable and we had difficulty keeping the motors on track and supporting the weight of the claw. Therefore, we switched to a design from Liberman on YouTube that used rods with bearings, rubber bands, and cardboard. After building an initial test of this design, it was clear that it would be much more stable and effective than our first design.
@@ -153,8 +152,6 @@ As the gantry was the most mechanically complicated part of this project, we loo
 In this design, there are two motors, one for movement in the x direction, and one for movement in the y direction. The motors are anchored to bearings which can slide freely along two sets of metal rods. The rubber bands act as tracks that the motors follow as they spin, pulling the entire apparatus in whichever way either motor is spinning. One issue we had with this design was that once the claw was attached, it was harder for the mechanism to slide along the rods, so we added some lubricant to solve this issue. 
 
 ### Wiring 
-
- 
 
 Before creating our wiring system, we decided on what was necessary to include to create a functioning system. We concluded that we needed to use three brush motors. Two motors were used to create movement along the gantry system, one motor was used to control the claw drop. We also needed to wire the servo motor which was used to open and close the claw. Finally, we added a line sensor to help trigger the beginning of the game.  
 
@@ -164,7 +161,9 @@ Physically we hid the Arduinos underneath the game's flooring to give the projec
 
 ### Code and app 
 
-We decided to use an app for this project to avoid creating a physical control system. A physical control system would have involved creating a controller for claw movement, and
+We decided to use an app for this project to avoid creating a physical control system. A physical control system would have involved creating a controller for claw movement, and this would have been more difficult than using code to control the motors. We were also familiar with coding motor movement because we used this skill for a few of our labs. Similarly, we used MIT app inventor to create our app because it had been introduced to us in lab.
+
+For our app we included five buttons, they included forward, backward, right, left, and drop. Each button controlled the claws position. The buttons we chose to include in our app were relatively simple, this was to create a clean interface and prevent confusion on the user's end.
 
 ## Test Results Discussion
 
