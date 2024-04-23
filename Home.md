@@ -117,6 +117,8 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 
 #### Procedure
 
+![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/f588f863-6629-48bf-aa97-debc853ba9d0)
+
 ### Code & App
 
 #### Equipment
