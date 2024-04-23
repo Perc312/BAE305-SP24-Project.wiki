@@ -214,4 +214,17 @@ For our app we included five buttons, they included forward, backward, right, le
 
 ## Test Results Discussion
 
+### System capabilities
+
+### System limitations 
+
 ## Testing Results
+
+### Claw opening
+
+### Claw drop depth
+
+### Gantry motor turn length
+
+### Full system compatibility
+
