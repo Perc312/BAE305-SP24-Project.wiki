@@ -120,7 +120,6 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 ![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/3749d7ac-d0b7-4b3c-b662-f8eac3dc506e)
 
 
-![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/f588f863-6629-48bf-aa97-debc853ba9d0)
 
 ### Code & App
 
