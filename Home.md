@@ -130,6 +130,20 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 
 ## Testing Description
 
+### Box 
+
+The only properties of the box that required testing were physical capabilities. This was tested after the glue had finished drying. We casually tested our physical capabilities by applying pressure in different areas. 
+
+### Claw 
+
+Test procedures for the claw included creating several claws physically.  
+
+Our first claw was 3D printed, we tested this claw by wiring it and having it physically open and close. From this short test, we determined that the width this claw opened was too small to reliably grab objects in our game. So, we created a claw with greater grip strength and mobility. 
+
+The second claw was provided to us by Dr. Jarro. We were unable to use this claw because it was difficult to incorporate a servo motor into it. 
+
+Finally, we created a third claw. To test its capabilities, we wired it and coded it to open and close. This claw had the ability to fully open which is what we were looking for. This was done using Arduino IDE and a red board. 
+
 ### Gantry
 
 To make sure the gantry functioned properly, we had to test that the motor were powerful enough to pull the whole system along the rods, that the bearings could slide easily over the rods, and that the motor could move in a straight line along the rubber band from one end of the box to the other in both the x and y directions. 
@@ -137,6 +151,21 @@ To make sure the gantry functioned properly, we had to test that the motor were 
 To ensure that the system could meet these requirements, we tested these features continuously as we were building it. The most challenging part was keeping both sets of rods and bearings perfectly straight at any points where they were glued down. Otherwise, the motors could not slide on them. Our tests showed that connecting the gantry to the box affected how the rods were positioned, and we therefore settled on a design that allowed us to remove the gantry from the box and adjust it if needed. 
 
 We tested each motor on its own before testing them together by isolating the part of the code that ran the motors. We then tested them again once the gantry had been incorporated into the box and attached to the claw so we could see how the added weight would affect their function. This test also showed whether the motors could stay on track along the rubber bands, and move smoothly across the rods. 
+
+### Wiring & Code & App 
+
+To test our wiring capabilities, we connected each component individually and operated them one at a time. For the motors in the gantry, this involved determining if moving them created movement along the rubber band. As well as testing the claw drop capabilities, if the motor did its job. We used the same process for the claw’s servo motor. 
+
+Dr. Jarro assisted us with the line sensor. To determine what would trigger the beginning of the game we tested what would and wouldn’t trigger the line sensor. This was done by utilizing a modified blink code to ensure that the sensor would detect the coin.  
+
+To sum up our testing procedure we worked with each component individually prior to incorporating them into our full system. This made it clear immediately if a single component would have an issue with the entire system. 
+
+For our coding approach, our testing procedure could be described as trial and error. If we attached a component and it did not work with the code we problem solved until the component properly worked. 
+
+### Entire system**Unfinished**
+
+To test the entire system we 
+
 
 ## Design Decision Discussion
 
