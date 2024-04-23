@@ -137,7 +137,7 @@ To make sure the gantry functioned properly, we had to test that the motor were 
 
 To ensure that the system could meet these requirements, we tested these features continuously as we were building it. The most challenging part was keeping both sets of rods and bearings perfectly straight at any points where they were glued down. Otherwise, the motors could not slide on them. Our tests showed that connecting the gantry to the box affected how the rods were positioned, and we therefore settled on a design that allowed us to remove the gantry from the box and adjust it if needed. 
 
-We tested each motor on its own before testing them together by isolating the part of the code that ran each motor.   
+We tested each motor on its own before testing them together by isolating the part of the code that ran the motors. We then tested them again once the gantry had been incorporated into the box and attached to the claw so we could see how the added weight would affect their function. This test also showed whether the motors could stay on track along the rubber bands, and move smoothly across the rods. 
 
 ## Design Decision Discussion
 
