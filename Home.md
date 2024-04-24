@@ -210,7 +210,7 @@ Physically we hid the Arduinos underneath the game's flooring to give the projec
 
 We decided to use an app for this project to avoid creating a physical control system. A physical control system would have involved creating a controller for claw movement, and this would have been more difficult than using code to control the motors. We were also familiar with coding motor movement because we used this skill for a few of our labs. Similarly, we used MIT app inventor to create our app because it had been introduced to us in lab.
 
-For our app we included five buttons, they included forward, backward, right, left, and drop. Each button controlled the claws position. The buttons we chose to include in our app were relatively simple, this was to create a clean interface and prevent confusion on the user's end.
+In addition to the Open Serial button, which starts serial communication between the app and the arduino, our app included five buttons including forward, backward, right, left, and drop. Each button controlled the claw's position. The buttons we chose to include in our app were relatively simple, this was to create a clean interface and prevent confusion on the user's end. There is also a label which will turn green if the serial is open and red if the serial is not open.
 
 ## Test Results Discussion
 
