@@ -28,10 +28,18 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 
 1. The files to laser-cut the required pieces for this build have been included in this repository. We created the files for this part of the project using Adobe Illustrator. There are a few small pieces included in this build so be mindful.
 2. After cutting all the pieces, begin assembling by gluing supports to each wall of the box, followed by carefully gluing the walls of the machine to the base of the machine. The support pieces will aid in keeping the walls upright as the glue dries and will also serve as a resting point for the floor of the game.
-![IMAGE](https://github.com/Perc312/BAE305-SP24-Project/blob/main/Gluing2.jpg)
+
+|![IMAGE](https://github.com/Perc312/BAE305-SP24-Project/blob/main/Gluing2.jpg)|
+|:---:|
+| *Figure 1.* Box assembly procedure|
 3. Glue the floor of the game together this involves creating small walls around the toy drop area and the hole where the wires are strung from the base to the gantry system. You can also glue the chute for the toy drop together and then glue it within the box. Do not glue the floor of the game down because you will need to remove it to work on circuitry that is stored below the floor.
-![IMAGE](https://github.com/Perc312/BAE305-SP24-Project/blob/main/FloorGlue.jpg)
-![IMAGE](https://github.com/Perc312/BAE305-SP24-Project/blob/main/ToyDrop.jpg)
+
+|![IMAGE](https://github.com/Perc312/BAE305-SP24-Project/blob/main/FloorGlue.jpg)|
+|:---:|
+| *Figure 2.* Box assembly procedure|
+|![IMAGE](https://github.com/Perc312/BAE305-SP24-Project/blob/main/ToyDrop.jpg)|
+| *Figure 3.* Box assembly procedure|
+
 4. Glue the supports for the acrylic sheet into the corners of the box. After these finish drying, slide the acrylic sheets into the supports, the bottom of the sheet will rest on the floor of the game as well. The sheets of acrylic and the floor of the game will remain unfixed so it is easy to open the mechanism up.
 
 
@@ -59,7 +67,9 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 7. Attach the other end of the string to the claw so that the claw hangs evenly and is not tilted. 
 6. Once the gantry section is complete, attach this motor with the claw attached below the bottom motor of the gantry (shown below).
 
-![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/70e9d909-c3cd-474b-b39b-4113b09d1071)
+|![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/70e9d909-c3cd-474b-b39b-4113b09d1071)|
+|:---:|
+| *Figure 4.* Gantry|
 
 ### Gantry
 
@@ -79,13 +89,17 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 1. Cut one 3in by 10in strip of cardboard, four 3in by 1in strips of cardboard, and one 3in by 3in square of cardboard. 
 2. Cut notches 2 inches apart into two of the 3x1in strips (shown below).
 
-![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/d1379599-dae8-4c38-bb2e-3324241431d5)
+|![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/d1379599-dae8-4c38-bb2e-3324241431d5)|
+|:---:|
+| *Figure 5.* Gantry assembly procedure|
 
 
 3. Glue two sliders onto the 3x10in strip of cardboard 2 inches apart such that the aluminum tubes can be slid through perpendicular to the cardboard's long edge. 
 4. Flip the strip over so the sliders are on the bottom. Glue the two notched 3x1in strips upright on either side of the 10in edge of the 3x10in strip (shown below). 
 
-![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/2fa5d70e-4c92-4aaf-a994-7d1ee640d097)
+|![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/2fa5d70e-4c92-4aaf-a994-7d1ee640d097)|
+|:---:|
+| *Figure 6.* Gantry assembly procedure|
 
 
 5. Glue two sliders onto the 3x3in cardboard square 2 inches apart. Slide two more aluminum rods through the sliders. 
@@ -98,14 +112,17 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 12. Make a small disc out of scotch tape or any lightweight material to glue to the end of the spoke of the motor so the rubber band does not fall off. 
 13. Cut two 3in by 4in rectangles of plywood with two 0.3in diameter holes drilled in the top 2 inches apart, and one 0.15in diameter hole drilled in between them (shown below).
  
-![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/67c97481-730e-4d5c-94cf-3d4ab6c4cebe)
+|![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/67c97481-730e-4d5c-94cf-3d4ab6c4cebe)|
+|:---:|
+| *Figure 7.* Gantry assembly procedure|
 
 14. Glue these rectangles onto the top of the box across from each other so the holes align such that the first set of rods can be inserted into them. The apparatus should be inserted so that the long cardboard strip is on top and the cardboard square hangs below.  
 15. Repeat steps 10, 11, and 12 using the motor glued to the long strip and the smaller hole in each wood rectangle to thread the rubber band through. 
 16. Stabilize as needed, final design shown below:
 
-![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/9f1d7088-e3f0-487f-accd-e3c19898f681)
-
+|![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/9f1d7088-e3f0-487f-accd-e3c19898f681)|
+|:---:|
+| *Figure 8.* Final gantry assembly|
 
 ### Wiring
 
@@ -127,6 +144,19 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 - Arduino IDE
 - MIT App inventor
 - LG G7 Phone
+
+#### Procedure
+![image](https://github.com/Perc312/BAE305-SP24-Project/blob/main/ClawMachineAppBlocks.png)
+![image](https://github.com/Perc312/BAE305-SP24-Project/blob/main/ClawMachineUserInterface.png)
+
+Claw1 code runs the line sensor and X and Y axis motors (gantry). (code currently in progress)
+ClawMachine2 code runs the Z axis motor and the servo motor for operating the claw. (code currently in progress)
+
+For testing:
+Use motorspeeds code to check the motors
+Use servomotortest code to check the servo
+Use linesensortest code to check the sensor
+Use DataToAppTest to check communication between the app and arduino
 
 ## Testing Description
 
