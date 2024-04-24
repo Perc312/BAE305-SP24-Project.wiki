@@ -272,6 +272,8 @@ In addition to the Open Serial button, which starts serial communication between
 
 ### Claw opening
 
+When the "Drop Claw" button is pressed on the app, the servo on the claw opens, then the unravels the string for a set amount of time, then the servo closes the claw, and the motor rewinds the string to bring the claw back up while closed. 
+
 ### Claw drop depth
 
 ### Gantry motor turn length
