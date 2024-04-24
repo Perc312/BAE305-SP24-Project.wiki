@@ -152,11 +152,6 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 Claw1 code runs the line sensor and X and Y axis motors (gantry). (code currently in progress)
 ClawMachine2 code runs the Z axis motor and the servo motor for operating the claw. (code currently in progress)
 
-For testing:
-Use motorspeeds code to check the motors
-Use servomotortest code to check the servo
-Use linesensortest code to check the sensor
-Use DataToAppTest to check communication between the app and arduino
 
 ## Testing Description
 
@@ -184,13 +179,17 @@ To ensure that the system could meet these requirements, we tested these feature
 
 We tested each motor on its own before testing them together by isolating the part of the code that ran the motors. We then tested them again once the gantry had been incorporated into the box and attached to the claw so we could see how the added weight would affect their function. This test also showed whether the motors could stay on track along the rubber bands, and move smoothly across the rods. 
 
-### Wiring & Code & App 
+### Wiring, Code, & App 
 
 To test our wiring capabilities, we connected each component individually and operated them one at a time. For the motors in the gantry, this involved determining if moving them created movement along the rubber band. As well as testing the claw drop capabilities, if the motor did its job. We used the same process for the claw’s servo motor. 
 
 Dr. Jarro assisted us with the line sensor. To determine what would trigger the beginning of the game we tested what would and wouldn’t trigger the line sensor. This was done by utilizing a modified blink code to ensure that the sensor would detect the coin.  
 
-To sum up our testing procedure we worked with each component individually prior to incorporating them into our full system. This made it clear immediately if a single component would have an issue with the entire system. 
+To sum up our testing procedure we worked with each component individually prior to incorporating them into our full system. This made it clear immediately if a single component would have an issue with the entire system. The codes used to test individual are included as files in this repository. For testing:
+ - Use motorspeeds code to check the motors
+ - Use servomotortest code to check the servo
+ - Use linesensortest code to check the sensor
+ - Use DataToAppTest to check communication between the app and arduino
 
 For our coding approach, our testing procedure could be described as trial and error. If we attached a component and it did not work with the code we problem solved until the component properly worked. 
 
