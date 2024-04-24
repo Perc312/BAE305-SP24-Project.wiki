@@ -274,9 +274,16 @@ In addition to the Open Serial button, which starts serial communication between
 
 When the "Drop Claw" button is pressed on the app, the servo on the claw opens, then the unravels the string for a set amount of time, then the servo closes the claw, and the motor rewinds the string to bring the claw back up while closed. 
 
+The result of testing the claw opening was that it worked best when it was open 12 degrees to closes at 1o degrees.
+
 ### Claw drop depth
+
+We found to drop the claw it had to go down about 5.5 inches which required the motor to be turned for 1.1 seconds during the drop duration and 1.25 seconds for the rise back up.
 
 ### Gantry motor turn length
 
+To move along the gantry we used a system where the system would move along the gantry in increments of one second. We also found that moving the claw four times was about the width of the entire system.
+
 ### Full system compatibility
 
+The entire system works together and we were able to play and win our game.
