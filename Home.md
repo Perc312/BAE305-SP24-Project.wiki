@@ -134,23 +134,42 @@ During this project, we were also introduced to "scrum". Scrum is commonly used 
 
 #### Procedure
 
-![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/3749d7ac-d0b7-4b3c-b662-f8eac3dc506e)
+This project used two arduinos, both of which were wired similarly to the diagram below, but the switch is not included in either circuit. For the first arduino, wire the circuit according to the diagram below for both motors. Also incorporate a line sensor and connect it to a digital pin, ground, and the voltage source; make sure that the wiring matches the labels on the sensor. For the second arduino, wire the circuit according to the diagram below for only one motor. Add a servo motor by connecting it to a PWM digital pin (via the attached white wire), ground (black wire), and voltage (red wire). Finally, connect the arduinos by connecting a digital pin in arduino 1 to a digital pin in arduino 2; we used pin 4 in arduino 1 and pin 2 in arduino 2. Also connect both the arduinos through ground.
+
+|![image](https://github.com/Perc312/BAE305-SP24-Project/assets/156240511/3749d7ac-d0b7-4b3c-b662-f8eac3dc506e)|
+|:-:|
+|*Figure 9.* Wiring diagram|
 
 
-
-### Code & App
+### Code 
 
 #### Equipment
 - Arduino IDE
+
+#### Procedure
+The codes for the claw machine were built partially based off of codes from our prior labs which utilized the motors. Additions were made to account for the communication between the two arduinos, to use the line sensor to detect a coin, and to move a servo to open and close the claw. The final working codes are included in the depository files. Claw1 code runs the first arduino, which is connected the line sensor and X and Y axis motors (gantry) and also communicates to the second arduino and the app. ClawMachine2 code runs the second arduino which controls the Z axis motor and the servo motor for operating the claw. Make sure that the pins used in the code match with the actual circuit in order for the system to run properly.
+
+### App
+
+#### Equipment
 - MIT App inventor
 - LG G7 Phone
 
 #### Procedure
-![image](https://github.com/Perc312/BAE305-SP24-Project/blob/main/ClawMachineAppBlocks.png)
-![image](https://github.com/Perc312/BAE305-SP24-Project/blob/main/ClawMachineUserInterface.png)
 
-Claw1 code runs the line sensor and X and Y axis motors (gantry). (code currently in progress)
-ClawMachine2 code runs the Z axis motor and the servo motor for operating the claw. (code currently in progress)
+1. Create a serial, a clock, six buttons, and two labels in the designer tab of MIT app inventor. Format the buttons and labels in the user interface as desired. The user resulting user interface is shown below.
+
+|![image](https://github.com/Perc312/BAE305-SP24-Project/blob/main/ClawMachineUserInterface.png)|
+|:-:|
+|*Figure 10.* App user interface|
+
+2. Use the blocks shown in Figure 10 to ensure that the app runs when it receives communication from the arduino, labels display that communication is received from the arduino, and all the buttons control the claw machine appropriately. In the blocks below, "CommsStatus" and "LabelDataArduino" are the names of the labels, and the names of the buttons are "Open_Serial," "Left," "Right," "Forward," "Backward," and "Drop_Claw." The serial and clock are called "Serial1" and "ReadFromArduino," respectively.
+
+|![image](https://github.com/Perc312/BAE305-SP24-Project/blob/main/ClawMachineAppBlocks.png)|
+|:-:|
+|*Figure 11.* Blocks used to build app|
+
+
 
 
 ## Testing Description
